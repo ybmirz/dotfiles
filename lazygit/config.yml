@@ -1,0 +1,21 @@
+gui:
+  nerdFontsVersion: "3"
+  border: rounded
+  theme:
+    activeBorderColor: ["#78a9ff", bold]
+    inactiveBorderColor: ["#525252"]
+    searchingActiveBorderColor: ["#ee5396", bold]
+    optionsTextColor: ["#33b1ff"]
+    selectedLineBgColor: ["#393939"]
+    inactiveViewSelectedLineBgColor: ["#262626"]
+    cherryPickedCommitFgColor: ["#3ddbd9"]
+    cherryPickedCommitBgColor: ["#262626"]
+    markedBaseCommitFgColor: ["#be95ff"]
+    unstagedChangesColor: ["#ee5396"]
+    defaultFgColor: ["#f2f4f8"]
+git:
+  diffRenderers:
+    - type: stdinFilter
+      name: delta
+      colorArg: always
+      command: delta --dark --paging=never --side-by-side=false

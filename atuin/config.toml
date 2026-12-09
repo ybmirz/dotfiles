@@ -1,0 +1,14 @@
+# atuin — local-only shell history search (no account, no cloud sync)
+auto_sync = false
+update_check = false
+style = "compact"
+inline_height = 20
+show_preview = true
+enter_accept = false          # Enter puts the command on the prompt so you can edit it; Tab too
+filter_mode = "global"
+search_mode = "fuzzy"
+secrets_filter = true         # don't record commands that look like they contain secrets/tokens
+history_filter = ["^export .*KEY", "^export .*TOKEN", "^security add-generic-password"]
+
+[theme]
+name = "oxocarbon"

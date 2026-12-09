@@ -5,9 +5,9 @@
 
     "layer": "top",
     "output": [ "*" ],
-    "position": "top",
+    "position": "right",
     "mod": "dock",
-    "height": 31,
+    "width": 31,
     "exclusive": true,
     "passthrough": false,
     "gtk-layer-shell": true,
@@ -25,7 +25,7 @@
 
     "custom/power": {
         "format": "{}",
-        "rotate": 0,
+        "rotate": 270,
         "exec": "echo ; echo  logout",
         "on-click": "logoutlaunch.sh 2",
         "on-click-right": "logoutlaunch.sh 1",
@@ -35,7 +35,7 @@
 
     "custom/cliphist": {
         "format": "{}",
-        "rotate": 0,
+        "rotate": 270,
         "exec": "echo ; echo 󰅇 clipboard history",
         "on-click": "sleep 0.1 && cliphist.sh c",
         "on-click-right": "sleep 0.1 && cliphist.sh d",
@@ -46,7 +46,7 @@
 
     "custom/wbar": {
         "format": "{}", //    //
-        "rotate": 0,
+        "rotate": 270,
         "exec": "echo ; echo  switch bar //  dock",
         "on-click": "wbarconfgen.sh n",
         "on-click-right": "wbarconfgen.sh p",
@@ -57,7 +57,7 @@
 
     "custom/theme": {
         "format": "{}",
-        "rotate": 0,
+        "rotate": 270,
         "exec": "echo ; echo 󰟡 switch theme",
         "on-click": "themeswitch.sh -n",
         "on-click-right": "themeswitch.sh -p",
@@ -68,7 +68,7 @@
 
     "custom/wallchange": {
         "format": "{}",
-        "rotate": 0,
+        "rotate": 270,
         "exec": "echo ; echo 󰆊 switch wallpaper",
         "on-click": "swwwallpaper.sh -n",
         "on-click-right": "swwwallpaper.sh -p",
@@ -79,9 +79,9 @@
 
 	"wlr/taskbar": {
 		"format": "{icon}",
-		"rotate": 0,
+		"rotate": 270,
 		"icon-size": 18,
-		"icon-theme": "Tela-circle-dracula",
+		"icon-theme": "Tela-circle-grey",
         "spacing": 0,
 		"tooltip-format": "{title}",
 		"on-click": "activate",
@@ -98,7 +98,7 @@
     "custom/spotify": {
         "exec": "mediaplayer.py --player spotify",
         "format": " {}",
-        "rotate": 0,
+        "rotate": 270,
         "return-type": "json",
         "on-click": "playerctl play-pause --player spotify",
         "on-click-right": "playerctl next --player spotify",
@@ -112,7 +112,7 @@
 
     "idle_inhibitor": {
         "format": "{icon}",
-        "rotate": 0,
+        "rotate": 270,
         "format-icons": {
             "activated": "󰥔",
             "deactivated": ""
@@ -121,7 +121,7 @@
 
     "clock": {
         "format": "{:%I:%M %p}",
-        "rotate": 0,
+        "rotate": 270,
         "format-alt": "{:%R 󰃭 %d·%m·%y}",
         "tooltip-format": "<span>{calendar}</span>",
         "calendar": {
@@ -164,7 +164,7 @@
 
     "tray": {
         "icon-size": 18,
-        "rotate": 0,
+        "rotate": 270,
         "spacing": 5
     },
 
@@ -175,7 +175,7 @@
             "critical": 20
         },
         "format": "{icon} {capacity}%",
-        "rotate": 0,
+        "rotate": 270,
         "format-charging": " {capacity}%",
         "format-plugged": " {capacity}%",
         "format-alt": "{time} {icon}",
@@ -184,7 +184,7 @@
 
     "backlight": {
         "device": "intel_backlight",
-        "rotate": 0,
+        "rotate": 270,
         "format": "{icon} {percent}%",
         "format-icons": ["", "", "", "", "", "", "", "", ""],
         "on-scroll-up": "brightnessctl set 1%+",
@@ -195,7 +195,7 @@
     "network": {
         "tooltip": true,
         "format-wifi": " ",
-        "rotate": 0,
+        "rotate": 270,
         "format-ethernet": "󰈀 ",
         "tooltip-format": "Network: <big><b>{essid}</b></big>\nSignal strength: <b>{signaldBm}dBm ({signalStrength}%)</b>\nFrequency: <b>{frequency}MHz</b>\nInterface: <b>{ifname}</b>\nIP: <b>{ipaddr}/{cidr}</b>\nGateway: <b>{gwaddr}</b>\nNetmask: <b>{netmask}</b>",
         "format-linked": "󰈀 {ifname} (No IP)",
@@ -207,7 +207,7 @@
 
 "pulseaudio": {
     "format": "{icon} {volume}",
-    "rotate": 0,
+    "rotate": 270,
     "format-muted": "婢",
     "on-click": "pavucontrol -t 3",
     "on-click-right": "volumecontrol.sh -s ''",
@@ -229,7 +229,7 @@
 
 "pulseaudio#microphone": {
     "format": "{format_source}",
-    "rotate": 0,
+    "rotate": 270,
     "format-source": "",
     "format-source-muted": "",
     "on-click": "pavucontrol -t 4",
@@ -242,7 +242,7 @@
 
     "custom/keybindhint": {
         "format": " ",
-        "rotate": 0,
+        "rotate": 270,
         "on-click": "keybinds_hint.sh"
     },
 
@@ -250,42 +250,49 @@
 // modules for padding //
 
     "custom/l_end": {
+        "rotate": 270,
         "format": " ",
         "interval" : "once",
         "tooltip": false
     },
 
     "custom/r_end": {
+        "rotate": 270,
         "format": " ",
         "interval" : "once",
         "tooltip": false
     },
 
     "custom/sl_end": {
+        "rotate": 270,
         "format": " ",
         "interval" : "once",
         "tooltip": false
     },
 
     "custom/sr_end": {
+        "rotate": 270,
         "format": " ",
         "interval" : "once",
         "tooltip": false
     },
 
     "custom/rl_end": {
+        "rotate": 270,
         "format": " ",
         "interval" : "once",
         "tooltip": false
     },
 
     "custom/rr_end": {
+        "rotate": 270,
         "format": " ",
         "interval" : "once",
         "tooltip": false
     },
 
     "custom/padd": {
+        "rotate": 270,
         "format": "  ",
         "interval" : "once",
         "tooltip": false
