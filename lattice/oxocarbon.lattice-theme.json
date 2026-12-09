@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "id": "at.mirzahiday.oxocarbon",
+  "name": "Oxocarbon",
+  "version": "1.0.0",
+  "author": "nyoom-engineering (palette), Mirza (Lattice mapping)",
+  "license": "MIT",
+  "description": "IBM Carbon-inspired palette: graphite greys with blue, purple, pink and cyan inks. Matches the rest of the rice.",
+  "variants": [
+    {
+      "id": "oxocarbon-dark",
+      "name": "Oxocarbon",
+      "appearance": "dark",
+      "colors": {
+        "window": "#161616", "chrome": "#161616", "panel": "#1c1c1c", "raised": "#262626",
+        "input": "#262626", "editor": "#161616", "pdf-ground": "#262626",
+        "text": "#f2f4f8", "text-secondary": "#a2a9b0",
+        "line": "#f2f4f81a", "line-strong": "#f2f4f82e",
+        "accent": "#78a9ff", "focus": "#78a9ff", "selection": "#78a9ff",
+        "danger": "#ee5396", "success": "#42be65", "warning": "#f1c21b", "info": "#33b1ff", "annotation": "#ff7eb6"
+      },
+      "syntax": {
+        "attribute": "#08bdba", "bracket": "#a2a9b0", "citation": "#ff7eb6", "comment": "#6f6f6f",
+        "comment-doc": "#8d8d8d", "constant": "#3ddbd9", "function": "#ff7eb6", "keyword": "#78a9ff",
+        "number": "#82cfff", "operator": "#78a9ff", "property": "#08bdba", "reference": "#be95ff",
+        "string": "#be95ff", "type": "#08bdba", "variable": "#f2f4f8", "variable-special": "#ee5396"
+      },
+      "terminal": {
+        "black": "#161616", "red": "#ee5396", "green": "#42be65", "yellow": "#f1c21b",
+        "blue": "#78a9ff", "magenta": "#be95ff", "cyan": "#3ddbd9", "white": "#dde1e6",
+        "bright-black": "#585858", "bright-red": "#ff7eb6", "bright-green": "#42be65", "bright-yellow": "#ffe97b",
+        "bright-blue": "#33b1ff", "bright-magenta": "#be95ff", "bright-cyan": "#08bdba", "bright-white": "#f2f4f8"
+      }
+    },
+    {
+      "id": "oxocarbon-light",
+      "name": "Oxocarbon Light",
+      "appearance": "light",
+      "colors": {
+        "window": "#ffffff", "chrome": "#f2f4f8", "panel": "#f2f4f8", "raised": "#ffffff",
+        "input": "#ffffff", "editor": "#ffffff", "pdf-ground": "#dde1e6",
+        "text": "#161616", "text-secondary": "#525252",
+        "line": "#16161617", "line-strong": "#16161626",
+        "accent": "#0f62fe", "focus": "#0f62fe", "selection": "#0f62fe",
+        "danger": "#da1e28", "success": "#198038", "warning": "#b28600", "info": "#0072c3", "annotation": "#d02670"
+      },
+      "syntax": {
+        "attribute": "#007d79", "bracket": "#525252", "citation": "#d02670", "comment": "#8d8d8d",
+        "comment-doc": "#6f6f6f", "constant": "#007d79", "function": "#d02670", "keyword": "#0f62fe",
+        "number": "#0072c3", "operator": "#0f62fe", "property": "#007d79", "reference": "#8a3ffc",
+        "string": "#8a3ffc", "type": "#007d79", "variable": "#161616", "variable-special": "#da1e28"
+      },
+      "terminal": {
+        "black": "#161616", "red": "#da1e28", "green": "#198038", "yellow": "#b28600",
+        "blue": "#0f62fe", "magenta": "#8a3ffc", "cyan": "#007d79", "white": "#dde1e6",
+        "bright-black": "#525252", "bright-red": "#d02670", "bright-green": "#24a148", "bright-yellow": "#f1c21b",
+        "bright-blue": "#4589ff", "bright-magenta": "#a56eff", "bright-cyan": "#08bdba", "bright-white": "#ffffff"
+      }
+    }
+  ]
+}

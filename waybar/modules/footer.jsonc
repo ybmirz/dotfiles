@@ -2,42 +2,49 @@
 // modules for padding //
 
     "custom/l_end": {
+        "rotate": ${r_deg},
         "format": " ",
         "interval" : "once",
         "tooltip": false
     },
 
     "custom/r_end": {
+        "rotate": ${r_deg},
         "format": " ",
         "interval" : "once",
         "tooltip": false
     },
 
     "custom/sl_end": {
+        "rotate": ${r_deg},
         "format": " ",
         "interval" : "once",
         "tooltip": false
     },
 
     "custom/sr_end": {
+        "rotate": ${r_deg},
         "format": " ",
         "interval" : "once",
         "tooltip": false
     },
 
     "custom/rl_end": {
+        "rotate": ${r_deg},
         "format": " ",
         "interval" : "once",
         "tooltip": false
     },
 
     "custom/rr_end": {
+        "rotate": ${r_deg},
         "format": " ",
         "interval" : "once",
         "tooltip": false
     },
 
     "custom/padd": {
+        "rotate": ${r_deg},
         "format": "  ",
         "interval" : "once",
         "tooltip": false

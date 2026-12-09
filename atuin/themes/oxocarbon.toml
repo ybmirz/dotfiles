@@ -1,0 +1,12 @@
+[theme]
+name = "oxocarbon"
+
+[colors]
+AlertInfo = "#42be65"
+AlertWarn = "#ff832b"
+AlertError = "#ee5396"
+Annotation = "#525252"
+Base = "#f2f4f8"
+Guidance = "#8d8d8d"
+Important = "#78a9ff"
+Title = "#be95ff"

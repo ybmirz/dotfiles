@@ -1,10 +1,10 @@
 * {
-    main-bg:            #11111be6;
-    main-fg:            #cdd6f4ff;
-    main-br:            #cba6f7ff;
-    main-ex:            #f5e0dcff;
-    select-bg:          #b4befeff;
-    select-fg:          #11111bff;
+    main-bg:            #161616e6;
+    main-fg:            #f2f4f8ff;
+    main-br:            #78a9ffff;
+    main-ex:            #3ddbd9ff;
+    select-bg:          #78a9ffff;
+    select-fg:          #161616ff;
     separatorcolor:     transparent;
     border-color:       transparent;
 }

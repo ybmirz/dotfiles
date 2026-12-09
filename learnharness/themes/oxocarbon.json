@@ -1,0 +1,18 @@
+{
+  "name": "Oxocarbon",
+  "mode": "dark",
+  "colors": {
+    "background": "#161616",
+    "surface": "#262626",
+    "border": "#393939",
+    "text": "#f2f4f8",
+    "textMuted": "#a2a9b0",
+    "accent": "#78a9ff",
+    "bold": "#be95ff",
+    "italic": "#ff7eb6",
+    "code": "#3ddbd9",
+    "error": "#ee5396",
+    "success": "#42be65",
+    "warning": "#f1c21b"
+  }
+}

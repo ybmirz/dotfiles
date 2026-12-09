@@ -16,3 +16,9 @@ logs/
 pulse/
 spotify/
 Vencord/
+
+# spicetify: Spotify app code, never commit
+spicetify/Backup/
+spicetify/Extracted/
+*.bak*
+backup-*/
